@@ -1,4 +1,4 @@
-# Sales-Report-Grocery-Store
+# Sales-Report
 
 # 📊 Store Sales Data Analysis Dashboard (Microsoft Excel)
 
